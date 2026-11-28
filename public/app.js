@@ -9,6 +9,7 @@ const btnRestart = document.getElementById('btn-restart');
 const btnOpen = document.getElementById('btn-open');
 
 let lastState = null;
+let profileTouched = false;   // the user picked a profile: the dropdown stops following the running one (pick.js)
 let statusTimer = null;
 let logsTimer = null;
 let authExpired = false;
@@ -60,6 +61,8 @@ function fmtUptime(ms) {
 async function refreshStatus() {
   const st = await api('/api/status');
   lastState = st;
+  const names = Array.from(profileSelect.options).map((o) => o.value);
+  profileSelect.value = LlamaPick.profileToShow(st, names, profileSelect.value, profileTouched);
 
   let label = 'stopped';
   if (st.running && st.healthy) label = 'running';
@@ -109,13 +112,19 @@ btnStart.addEventListener('click', async () => {
   refreshStatus();
 });
 
+profileSelect.addEventListener('change', () => { profileTouched = true; });
+
 btnStop.addEventListener('click', async () => {
+  const ask = LlamaPick.stopQuestion(lastState);
+  if (ask && !window.confirm(ask)) return;
   btnStop.disabled = true;
   await api('/api/stop', { method: 'POST' });
   refreshStatus();
 });
 
 btnRestart.addEventListener('click', async () => {
+  const ask = LlamaPick.restartQuestion(lastState, profileSelect.value);
+  if (ask && !window.confirm(ask)) return;
   await api('/api/restart', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ profile: profileSelect.value }) });
   refreshStatus();
 });
