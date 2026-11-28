@@ -55,7 +55,8 @@ what a new session needs first. The user writes in Thai; answer in Thai. On long
   `C:\Program Files\GrafanaLabs\Alloy\config.alloy`. `logs\firewall\inbound.log` must stay out of
   it: it is rewritten in full every minute, so Alloy would re-ship all of it each time. This
   machine has no sshd, so it has no OpenSSH block.
-- **Metrics (2026-11-13):** Telegraf 1.36.3 (service `telegraf`, files in
+- **Metrics (2026-11-13):** Telegraf 1.40.3 since 2026-11-16, old exe kept as
+  `telegraf.exe.bak-1.36.3` (service `telegraf`, files in
   `C:\Program Files\InfluxData\telegraf`, bucket `homelab-airuntime`, host tag `server3`)
   scrapes `http://127.0.0.1:11435/metrics` every 30 s (measurement `llamacpp`, fields keep the
   `llamacpp:` prefix; bearer token = our API key file, which SYSTEM can read) and runs
