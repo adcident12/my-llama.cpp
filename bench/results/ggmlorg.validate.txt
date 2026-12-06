@@ -1,0 +1,5 @@
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'wr5PGRFsIo2NLBSFQajt5uTVUL9TEJyB'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] The current weather in **Chiang Mai** is:  🌡️ **31°C** with **light rain** 🌧️
+vision         : A Shiba Inu dressed in a bright orange astronaut suit stands on a moon-like surface holding a Chilean flag, with a pale planet glowing in the starry black sky behind it.
+ALL OK

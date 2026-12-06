@@ -1,0 +1,66 @@
+=== qwen3.8-27b-nvfp4-mtp 06:29:04
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 11796)... model load can take 1-2 min for a 35B model.
+0, 12267 MiB 1, 12903 MiB 
+metrics lines: 15
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': '5d6jDydPWCQefS4BoU9wbWxPuDr6Mj3O'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather there is **31°C with light rain**. An umbrella might come in handy!
+vision         : A Shiba Inu dog dressed in a bright orange astronaut suit and helmet stands on a rocky lunar surface under a starry black sky with a large moon overhead, holding a small flag on a pol
+ALL OK
+20 requests: 19 correct tool calls, 0 garbled
+nvfp4mtp_b12359 {'tok_s_median': 39.8, 'acceptance': 0.924, 'correct': 15, 'n': 15}
+nvfp4mtp_b12359 {'prompt_tokens': 7612, 'pp_tok_s': 1326.3, 'tg_tok_s': 35.0, 'gen_tokens': 128, 'wall_s': 9.5}
+nvfp4mtp_b12359 {'prompt_tokens': 30287, 'pp_tok_s': 1159.2, 'tg_tok_s': 27.5, 'gen_tokens': 128, 'wall_s': 30.9}
+nvfp4mtp_b12359 turn 0: ctx   7634 tok (new  7634) | commit  29.9 GB
+nvfp4mtp_b12359 turn 1: ctx  15425 tok (new  7795) | commit  30.1 GB
+nvfp4mtp_b12359 turn 2: ctx  23021 tok (new  7600) | commit  30.1 GB
+nvfp4mtp_b12359 turn 3: ctx  30403 tok (new  7386) | commit  30.1 GB
+nvfp4mtp_b12359 turn 4: ctx  37667 tok (new  7268) | commit  30.1 GB
+nvfp4mtp_b12359 turn 5: ctx  45828 tok (new  8165) | commit  30.1 GB
+=== swift-1.5-mtp 06:36:04
+Starting profile 'swift-1.5-mtp' (pid 2044)... model load can take 1-2 min for a 35B model.
+0, 10157 MiB 1, 10845 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'E40OVS8UtWIADG8hjRdv9yP8gMwLxDdi'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather there is **31°C with light rain**.
+vision         : A Shiba Inu dog dressed in an orange astronaut suit stands on a cratered, moon-like surface holding a blue, white, and red flag with a star, while a glow
+ALL OK
+15 requests: 15 correct tool calls, 0 garbled
+=== flint-40b 06:38:37
+Starting profile 'flint-40b' (pid 20148)... model load can take 1-2 min for a 35B model.
+0, 14841 MiB 1, 13139 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'vXVHBsuA3sY5JWKqkM7U4Dh489CvZVsZ'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] Based on the file you provided, you live in **Chiang Mai**, and here's the current weather:  🌤️ **Current 
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+15 requests: 13 correct tool calls, 0 garbled
+=== bonsai2-27b 06:42:00
+Starting profile 'bonsai2-27b' (pid 12476)... model load can take 1-2 min for a 35B model.
+0, 607 MiB 1, 13189 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'ivUMtuL9eFGCzkAIkN8ju70egTjbx653'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather there is **31°C with light rain**.
+vision         : A Shiba Inu dog dressed in an orange astronaut spacesuit stands on a cratered moon-like surface holding a flag resembling that of Venezuela, with a full 
+ALL OK
+15 requests: 15 correct tool calls, 0 garbled
+=== saluki-27b 06:43:56
+Starting profile 'saluki-27b' (pid 12100)... model load can take 1-2 min for a 35B model.
+0, 604 MiB 1, 13517 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'EvWiqx4Rr3IHsTWDHpGL8gVAz1GISQQS'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather there is **31°C with light rain**.
+vision         : A Shiba Inu wearing an orange space suit and helmet stands on a cratered, moon-like surface holding a blue, white, and red flag, with a glowing moon and 
+ALL OK
+15 requests: 13 correct tool calls, 0 garbled
+=== qwen3.6-mtp 06:46:07
+Starting profile 'qwen3.6-mtp' (pid 21052)... model load can take 1-2 min for a 35B model.
+0, 12830 MiB 1, 13403 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'HJZE0LHD5CWvK11FLCgvf030kbVbS9sW'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in Chiang Mai. The current weather there is 31°C with light rain.
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+15 requests: 13 correct tool calls, 0 garbled
+=== restoring 06:49:13
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 4724)... model load can take 1-2 min for a 35B model.
+nvfp4-mtp running
+DONE 06:51:07

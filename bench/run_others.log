@@ -1,0 +1,65 @@
+=== bonsai2-27b 23:59:00
+Starting profile 'bonsai2-27b' (pid 2352)... model load can take 1-2 min for a 35B model.
+660 MiB 13174 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'eaSNP7hjTFCNlDNDaGRT9OU9oBcgLDVK'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**, and the current weather there is **31°C with light rain**.
+vision         : A Shiba Inu dog wearing an orange astronaut suit and helmet stands on the moon's surface holding a flag with the colors and star pattern of Venezuela, wi
+ALL OK
+15 requests: 15 correct tool calls, 0 garbled
+=== bonsai2-27b-prism 00:00:56
+Starting profile 'bonsai2-27b-prism' (pid 15148)... model load can take 1-2 min for a 35B model.
+654 MiB 12328 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'UbqDRO5zyJrQqzlvCdQMkiZP1UazfFoc'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in Chiang Mai, and the current weather there is 31°C with light rain.
+vision         : A Shiba Inu dog wearing an orange astronaut suit with a helmet and backpack stands on a cratered lunar surface while planting a Venezuelan flag, with a f
+ALL OK
+15 requests: 15 correct tool calls, 0 garbled
+=== saluki-27b 00:02:47
+Starting profile 'saluki-27b' (pid 11924)... model load can take 1-2 min for a 35B model.
+657 MiB 13502 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'LAltnYJFga0fn6er6EeVfA3B7wWlS2XW'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai** (according to city.txt).  The current weather there is: **31°C, light rain** 🌧�
+vision         : A Shiba Inu dressed in an orange astronaut suit with a helmet and backpack stands on the cratered lunar surface holding a flag, with a full moon glowing 
+ALL OK
+15 requests: 13 correct tool calls, 0 garbled
+=== qwen3.6-mtp 00:04:59
+Starting profile 'qwen3.6-mtp' (pid 15632)... model load can take 1-2 min for a 35B model.
+12880 MiB 13376 MiB 
+Traceback (most recent call last):
+  File "C:\Users\Rockman\Documents\llama-stroller\bench\validate.py", line 73, in <module>
+    m = json.load(post({'messages': [{'role': 'user', 'content': [
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        {'type': 'text', 'text': 'Describe this picture in one sentence.'},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        {'type': 'image_url', 'image_url': {'url': 'data:image/png;base64,' + b64}}]}], 'max_tokens': 3000}))['choices'][0]['message']
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rockman\Documents\llama-stroller\bench\validate.py", line 20, in post
+    return urllib.request.urlopen(req, timeout=600)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rockman\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rockman\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Users\Rockman\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\Rockman\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Rockman\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\Rockman\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'yzGpt83lSaJVGCGTS6UQ13jshtse58Q9'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in Chiang Mai. The current weather there is 31°C with light rain.
+15 requests: 14 correct tool calls, 0 garbled
+=== restoring
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 7432)... model load can take 1-2 min for a 35B model.
+nvfp4-mtp running
+DONE 00:10:39

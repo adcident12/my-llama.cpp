@@ -1,0 +1,16 @@
+=== qwen3.8-27b-nvfp4-mtp 20:24:51
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 4800)... model load can take 1-2 min for a 35B model.
+qwen3.8-27b-nvfp4-mtp did not start
+0.08.947.011 I srv  llama_server: initializing ...
+0.08.947.026 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.09.025.385 I srv    load_model: loading model 'C:\llama.cpp\models\Qwen3.8-27B-NVFP4-cdiamond\Qwen3.8-27B-iMatrix-NVFP4-MTP.gguf'
+0.10.698.556 E llama_model_load: error loading model: tensor 'blk.0.ssm_beta.weight' of type nvfp4 requires a weight scale, but 'blk.0.ssm_beta.scale' is missing; re-convert the model
+0.10.698.567 E llama_model_load_from_file_impl: failed to load model
+0.10.706.938 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.11.463.781 E llama_model_load: error loading model: tensor 'blk.0.ssm_beta.weight' of type nvfp4 requires a weight scale, but 'blk.0.ssm_beta.scale' is missing; re-convert the model
+0.11.463.790 E llama_model_load_from_file_impl: failed to load model
+0.11.463.796 E cmn  common_init_: failed to load model 'C:\llama.cpp\models\Qwen3.8-27B-NVFP4-cdiamond\Qwen3.8-27B-iMatrix-NVFP4-MTP.gguf'
+0.11.463.799 E srv    load_model: failed to load model, 'C:\llama.cpp\models\Qwen3.8-27B-NVFP4-cdiamond\Qwen3.8-27B-iMatrix-NVFP4-MTP.gguf'
+0.11.463.863 I srv    operator(): operator(): cleaning up before exit...
+0.11.465.375 E srv  server_run_i: exiting due to model loading error
+DONE 20:25:15
