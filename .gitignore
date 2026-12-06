@@ -6,3 +6,4 @@ secrets/
 bench/data/
 bench/.venv/
 logs/firewall/
+__pycache__/

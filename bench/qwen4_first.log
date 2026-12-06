@@ -1,0 +1,31 @@
+=== qwen4-35b-a3b 20:35:00
+Starting profile 'qwen4-35b-a3b' (pid 3540)... model load can take 1-2 min for a 35B model.
+load time ~156 s
+2.10.311.180 I common_speculative_init_result: loading draft model 'C:\llama.cpp\models\Qwen4-35B-A3B-GGUF\mtp-Qwen4-35B-A3B-Q4_0.gguf'
+0, 13571 MiB 1, 12895 MiB 
+RAM free 0.6 GB | commit 37.0/41.6 GB | llama-server WS 7.9 GB
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'OUhnWBgFLGYewUmCWH5jXbTBqFDUpfeh'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] The weather in **Chiang Mai** right now is **31°C with light rain** — warm and a bit wet, so you might want an umbrella 
+vision         : A Shiba Inu dressed in an orange astronaut suit stands on the cratered lunar surface holding a red, blue, white, and yellow flag, with a glowing moon and stars filling the dark sky be
+ALL OK
+20 requests: 19 correct tool calls, 0 garbled
+qwen4_b13026 {'tok_s_median': 62.7, 'acceptance': 0.816, 'correct': 15, 'n': 15}
+RAM free 0.5 GB | commit 38.2/43.7 GB | llama-server WS 7.6 GB
+qwen4_b13026 {'prompt_tokens': 7612, 'pp_tok_s': 585.3, 'tg_tok_s': 42.8, 'gen_tokens': 128, 'wall_s': 16.1}
+qwen4_b13026 {'prompt_tokens': 30293, 'pp_tok_s': 834.3, 'tg_tok_s': 47.8, 'gen_tokens': 128, 'wall_s': 46.6}
+RAM free 0.3 GB | commit 38.3/43.7 GB | llama-server WS 7.6 GB
+qwen4_b13026 turn 0: ctx   7643 tok (new  7643) | commit  30.4 GB
+qwen4_b13026 turn 1: ctx  15445 tok (new 15445) | commit  30.4 GB
+qwen4_b13026 turn 2: ctx  23052 tok (new 23052) | commit  30.4 GB
+qwen4_b13026 turn 3: ctx  30445 tok (new 30445) | commit  30.6 GB
+qwen4_b13026 turn 4: ctx  37720 tok (new  7264) | commit  30.6 GB
+qwen4_b13026 turn 5: ctx  45892 tok (new  8161) | commit  30.6 GB
+RAM free 0.5 GB | commit 38.4/43.7 GB | llama-server WS 7.4 GB
+6.23.026.826 I slot print_timing: id  0 | task 2465 | draft acceptance = 0.60000 (    6 accepted /    10 generated), mean len =  2.20
+6.30.088.061 I slot print_timing: id  0 | task 2606 | draft acceptance = 0.41667 (    5 accepted /    12 generated), mean len =  1.83
+6.35.018.204 I slot print_timing: id  0 | task 2620 | draft acceptance = 0.70000 (    7 accepted /    10 generated), mean len =  2.40
+=== restoring 20:41:43
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 1128)... model load can take 1-2 min for a 35B model.
+nvfp4-mtp running
+DONE 20:42:52

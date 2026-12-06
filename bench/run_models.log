@@ -1,0 +1,67 @@
+=== flint (flint-40b) 20:24:40
+0, 15020 MiB
+1, 13238 MiB
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'MHWtRfYXeJ12sruGQbNzaMhTJ0TZnOJY'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] Based on the file, you live in **Chiang Mai**. The current weather there is **31°C with light rain**.  It's quite warm a
+20 requests: 18 correct tool calls, 0 garbled
+flint bfcl: 0/0 new items ok (0s)
+flint gsm8k: 57/60 new items ok (760s)
+flint humaneval: 47/50 new items ok (1160s)
+flint think: 4/6 new items ok (379s)
+flint mc_think: 42/61 new items ok (1960s)
+flint {'prompt_tokens': 6928, 'pp_tok_s': 1876.4, 'tg_tok_s': 63.3, 'gen_tokens': 128, 'wall_s': 5.8}
+flint {'prompt_tokens': 27699, 'pp_tok_s': 1807.4, 'tg_tok_s': 52.0, 'gen_tokens': 128, 'wall_s': 17.9}
+flint turn 0: ctx   6940 tok (new  6940) | commit  31.2 GB
+flint turn 1: ctx  14025 tok (new  7085) | commit  31.2 GB
+flint turn 2: ctx  20941 tok (new  6916) | commit  31.2 GB
+flint turn 3: ctx  27777 tok (new  6836) | commit  31.2 GB
+flint turn 4: ctx  34434 tok (new  6657) | commit  31.2 GB
+flint turn 5: ctx  41811 tok (new  7377) | commit  31.2 GB
+=== swift15mtp (swift-1.5-mtp) 21:37:45
+Starting profile 'swift-1.5-mtp' (pid 11004)... model load can take 1-2 min for a 35B model.
+0, 10207 MiB
+1, 10790 MiB
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'Mb5ra7Za18wdQWiOdUJp0csKmUUuH9x0'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather there is **31°C with light rain**. ☔
+vision         : A Shiba Inu dog clad in an orange astronaut suit stands on a gray, cratered lunar surface, holding a blue, yellow, red, and white flag with a white star, while a glowing moon hangs in
+ALL OK
+20 requests: 20 correct tool calls, 0 garbled
+swift15mtp bfcl: 125/150 new items ok (621s)
+swift15mtp mmlupro: 80/140 new items ok (121s)
+swift15mtp thai: 240/354 new items ok (313s)
+swift15mtp gsm8k: 59/60 new items ok (522s)
+swift15mtp humaneval: 47/50 new items ok (371s)
+swift15mtp think: 4/6 new items ok (466s)
+swift15mtp mc_think: 50/61 new items ok (2208s)
+swift15mtp {'prompt_tokens': 7614, 'pp_tok_s': 764.7, 'tg_tok_s': 32.9, 'gen_tokens': 128, 'wall_s': 13.9}
+swift15mtp {'prompt_tokens': 30286, 'pp_tok_s': 729.2, 'tg_tok_s': 28.7, 'gen_tokens': 128, 'wall_s': 46.0}
+swift15mtp turn 0: ctx   7632 tok (new  7632) | commit  26.3 GB
+swift15mtp turn 1: ctx  15423 tok (new  7795) | commit  26.4 GB
+swift15mtp turn 2: ctx  23019 tok (new  7600) | commit  26.4 GB
+swift15mtp turn 3: ctx  30401 tok (new  7386) | commit  26.4 GB
+swift15mtp turn 4: ctx  37665 tok (new  7268) | commit  26.4 GB
+swift15mtp turn 5: ctx  45826 tok (new  8165) | commit  26.4 GB
+=== nvfp4mtp (qwen3.8-27b-nvfp4-mtp) 23:00:30
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 18616)... model load can take 1-2 min for a 35B model.
+0, 12313 MiB
+1, 12848 MiB
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'yyycJYF9eQ3Cs8cJMqhS1q6ylyhLSI4z'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. 🌦️  The current weather there is **31°C** with **light rain**. Might be a good idea to have 
+vision         : A Shiba Inu dog clad in a bright orange astronaut suit and helmet stands on a cratered, moon-like surface against a starry black sky, holding a small blue, white, red, and yellow flag
+ALL OK
+20 requests: 19 correct tool calls, 0 garbled
+nvfp4mtp mc_think: 45/61 new items ok (3158s)
+nvfp4mtp {'prompt_tokens': 7616, 'pp_tok_s': 1118.7, 'tg_tok_s': 34.9, 'gen_tokens': 128, 'wall_s': 10.5}
+nvfp4mtp {'prompt_tokens': 30288, 'pp_tok_s': 1011.8, 'tg_tok_s': 25.5, 'gen_tokens': 128, 'wall_s': 35.0}
+nvfp4mtp turn 0: ctx   7635 tok (new  7635) | commit  30.0 GB
+nvfp4mtp turn 1: ctx  15426 tok (new  7795) | commit  30.1 GB
+nvfp4mtp turn 2: ctx  23022 tok (new  7600) | commit  30.1 GB
+nvfp4mtp turn 3: ctx  30404 tok (new  7386) | commit  30.1 GB
+nvfp4mtp turn 4: ctx  37668 tok (new  7268) | commit  30.1 GB
+nvfp4mtp turn 5: ctx  45829 tok (new  8165) | commit  30.1 GB
+=== restoring qwen3.8-27b-nvfp4-mtp 23:58:56
+nvfp4-mtp running
+DONE 23:58:57

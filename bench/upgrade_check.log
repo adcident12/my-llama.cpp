@@ -1,0 +1,23 @@
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 23576)... model load can take 1-2 min for a 35B model.
+=== nvfp4-mtp on b11960
+12332 MiB 12848 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'ma4WVrWR85cEAyZxidEzy1u21VSnGoPn'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather there is **31°C with light rain**. ☔️
+vision         : A Shiba Inu dog dressed in an orange astronaut suit stands on a gray, cratered lunar surface holding a small flag with blue, white, and red stripes and stars, while a pale moon hangs 
+ALL OK
+20 requests: 19 correct tool calls, 0 garbled
+nvfp4mtp_b11960 {'tok_s_median': 39.1, 'acceptance': 0.928, 'correct': 15, 'n': 15}
+nvfp4mtp_b11960 {'prompt_tokens': 7613, 'pp_tok_s': 1100.1, 'tg_tok_s': 32.1, 'gen_tokens': 128, 'wall_s': 11.0}
+nvfp4mtp_b11960 {'prompt_tokens': 30284, 'pp_tok_s': 1030.3, 'tg_tok_s': 29.7, 'gen_tokens': 128, 'wall_s': 33.8}
+nvfp4mtp_b11960 turn 0: ctx   7633 tok (new  7633) | commit  30.0 GB
+nvfp4mtp_b11960 turn 1: ctx  15424 tok (new  7795) | commit  30.1 GB
+nvfp4mtp_b11960 turn 2: ctx  23020 tok (new  7600) | commit  30.1 GB
+nvfp4mtp_b11960 turn 3: ctx  30402 tok (new  7386) | commit  30.1 GB
+nvfp4mtp_b11960 turn 4: ctx  37666 tok (new  7268) | commit  30.1 GB
+nvfp4mtp_b11960 turn 5: ctx  45827 tok (new  8165) | commit  30.1 GB
+=== prism-b12128 on bonsai (fresh extract, not installed)
+version: 0.7.0-dev (build 12128, commit d7b289683)
+20 requests: 20 correct tool calls, 0 garbled
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 1468)... model load can take 1-2 min for a 35B model.
+DONE 20:05:10

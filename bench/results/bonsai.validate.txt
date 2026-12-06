@@ -1,0 +1,5 @@
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': '5nk6AkOyblY2I5I0zYnFnm1Fc0U5W1JJ'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. It's currently **31°C with light rain**.
+vision         : A Shiba Inu dog dressed in an orange astronaut suit and helmet stands on the cratered lunar surface, holding a flag resembling the Venezuelan flag, with a large moon visible in the starry black sky be
+ALL OK
