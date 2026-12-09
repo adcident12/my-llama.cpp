@@ -3,7 +3,8 @@
   "modelsDir": "C:\\llama.cpp\\models",
   "controlPort": 4570,
   "controlHost": "0.0.0.0",
-  "defaultProfile": "qwen3.6-mtp",
+  "defaultProfile": "qwen3.8-27b-nvfp4-mtp",
+  "autoStartOnBoot": true,
   "profiles": {
     "qwen3.6-mtp": {
       "model": "Qwen3.6-35B-A3B-MTP-GGUF/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",

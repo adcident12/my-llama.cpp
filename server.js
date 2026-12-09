@@ -90,4 +90,6 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(config.controlPort, config.controlHost, () => {
   console.log(`llama-controller control server on http://${config.controlHost}:${config.controlPort}`);
+  // config.autoStartOnBoot: start defaultProfile unless llama-server already runs (see lib/autostart.js).
+  require('./lib/autostart').autoStart(config).catch((err) => console.error('autostart failed:', err));
 });
