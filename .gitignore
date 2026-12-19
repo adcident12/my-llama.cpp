@@ -8,3 +8,5 @@ bench/.venv/
 logs/firewall/
 logs/services/
 __pycache__/
+CLAUDE.local.md
+config.json.bak-*
