@@ -136,20 +136,6 @@
       "extraArgs": "--alias qwen3.8-27b-nvfp4-mtp --cache-ram 0 --ctx-checkpoints 8 --load-mode dio --tensor-split 1,1 --no-reasoning-preserve --spec-type draft-mtp --spec-draft-n-max 3 --spec-draft-n-ubatch 128 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0 --presence-penalty 0.0 --api-key-file C:\\Users\\Rockman\\Documents\\llama-stroller\\secrets\\llama-api-key.txt --mmproj C:\\llama.cpp\\models\\Qwen3.8-27B-GGUF-v3\\mmproj-F16.gguf --metrics",
       "note": "Main model since 2026-12-19, replacing qwen3.8-27b-nvfp4-mtp (kept as the rollback), on b13468 (same alias, so clients need no change). Has .scale tensors, which builds after ~b12827 require (llama.cpp #33297). Tuned: -ub 512 (default) and --spec-draft-n-max 3: 45.0 tok/s decode, 1277 tok/s prefill at 30k; larger -ub was slower and used more memory. esatapedico MID-HIGH: attention in NVFP4, heads Q8_0. Needs its own inbound firewall rule for C:\\llama.cpp\\_b13468\\llama-server.exe.",
       "llamaDir": "C:\\llama.cpp\\_b13468"
-    },
-    "qwen3.8-27b-utautako": {
-      "model": "Qwen3.8-27B-NVFP4-utautako/Qwen3.8-27B-NVFP4-MTP-Q6attn.gguf",
-      "host": "127.0.0.1",
-      "port": 11435,
-      "ctxSize": 131072,
-      "gpuLayers": 999,
-      "parallel": 1,
-      "flashAttn": "on",
-      "cacheTypeK": "q8_0",
-      "cacheTypeV": "q8_0",
-      "extraArgs": "--alias qwen3.8-27b-nvfp4-mtp --cache-ram 0 --ctx-checkpoints 8 --load-mode dio --tensor-split 1,1 --no-reasoning-preserve --spec-type draft-mtp --spec-draft-n-max 2 --spec-draft-n-ubatch 128 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0 --presence-penalty 0.0 --api-key-file C:\\Users\\Rockman\\Documents\\llama-stroller\\secrets\\llama-api-key.txt --mmproj C:\\llama.cpp\\models\\Qwen3.8-27B-GGUF-v3\\mmproj-F16.gguf --metrics --chat-template-file C:\\llama.cpp\\models\\Qwen3.8-27B-NVFP4-utautako\\chat_template.jinja",
-      "note": "Tested 2026-12-19 on b13468, NOT adopted: prefill 1009 tok/s at 30k against 1300 for esatapedico. Localhost only. Has .scale tensors, which builds after ~b12827 require (llama.cpp #33297). Flags copied from qwen3.8-27b-nvfp4-mtp. utautako Q6attn: attention Q6_K. Its own template lacks the developer role and merged system messages, so it uses the cdiamond one.",
-      "llamaDir": "C:\\llama.cpp\\_b13468"
     }
   }
 }

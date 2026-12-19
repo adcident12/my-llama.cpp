@@ -961,7 +961,8 @@ file, the fastest prefill of the MTP options, and ~4GB more VRAM headroom.
 
 Tested 2026-12-19. Two NVFP4 + MTP files of the same model whose tensors carry the
 `.scale` that newer builds require: esatapedico MID-HIGH (16.9GB, attention in NVFP4) and
-utautako Q6attn (17.4GB, attention in Q6_K). Both ran on b13468; the old profile's
+utautako Q6attn (17.4GB, attention in Q6_K). Both ran on b13468 (utautako
+was deleted after the test); the old profile's
 figures are from b12359, so speed differences mix the file and the build.
 
 | `-ub` 512, draft depth 2 | `qwen3.8-27b-nvfp4-mtp` | esatapedico | utautako |
