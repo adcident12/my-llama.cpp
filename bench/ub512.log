@@ -1,0 +1,45 @@
+=== esatapedico_b13468_ub512_n3 06:34:46
+Starting profile 'qwen3.8-27b-esatapedico' (pid 23932)... model load can take 1-2 min for a 35B model.
+load 81 s
+RAM free 3.8 GB | commit 37.1/41.7 GB
+0, 11831 MiB 1, 12356 MiB 
+ALL OK
+20 requests: 20 correct tool calls, 0 garbled
+esatapedico_b13468_ub512_n3 {'tok_s_median': 45.0, 'acceptance': 0.898, 'correct': 15, 'n': 15}
+esatapedico_b13468_ub512_n3 {'prompt_tokens': 7615, 'pp_tok_s': 1535.4, 'tg_tok_s': 37.1, 'gen_tokens': 128, 'wall_s': 8.4}
+esatapedico_b13468_ub512_n3 {'prompt_tokens': 30287, 'pp_tok_s': 1283.3, 'tg_tok_s': 31.9, 'gen_tokens': 128, 'wall_s': 27.6}
+esatapedico_b13468_ub512_n3_r2 {'prompt_tokens': 7616, 'pp_tok_s': 1427.0, 'tg_tok_s': 36.4, 'gen_tokens': 128, 'wall_s': 8.9}
+esatapedico_b13468_ub512_n3_r2 {'prompt_tokens': 30284, 'pp_tok_s': 1270.4, 'tg_tok_s': 32.3, 'gen_tokens': 128, 'wall_s': 27.8}
+esatapedico_b13468_ub512_n3 turn 0: ctx   7626 tok (new  7626) | commit  31.9 GB
+esatapedico_b13468_ub512_n3 turn 1: ctx  15417 tok (new  7795) | commit  32.2 GB
+esatapedico_b13468_ub512_n3 turn 2: ctx  23013 tok (new  7600) | commit  32.4 GB
+esatapedico_b13468_ub512_n3 turn 3: ctx  30395 tok (new  7386) | commit  32.4 GB
+esatapedico_b13468_ub512_n3 turn 4: ctx  37659 tok (new  7268) | commit  32.4 GB
+esatapedico_b13468_ub512_n3 turn 5: ctx  45820 tok (new  8165) | commit  32.2 GB
+RAM free 2.7 GB | commit 38.5/43.7 GB
+0, 12058 MiB 1, 12470 MiB 
+=== esatapedico_b13468_ub512_n4 06:41:16
+Starting profile 'qwen3.8-27b-esatapedico' (pid 21304)... model load can take 1-2 min for a 35B model.
+load 77 s
+RAM free 4.0 GB | commit 37.0/41.7 GB
+0, 11814 MiB 1, 12356 MiB 
+ALL OK
+20 requests: 19 correct tool calls, 0 garbled
+esatapedico_b13468_ub512_n4 {'tok_s_median': 49.1, 'acceptance': 0.852, 'correct': 15, 'n': 15}
+esatapedico_b13468_ub512_n4 {'prompt_tokens': 7616, 'pp_tok_s': 1412.7, 'tg_tok_s': 36.2, 'gen_tokens': 128, 'wall_s': 8.9}
+esatapedico_b13468_ub512_n4 {'prompt_tokens': 30287, 'pp_tok_s': 1229.8, 'tg_tok_s': 33.4, 'gen_tokens': 128, 'wall_s': 28.5}
+esatapedico_b13468_ub512_n4_r2 {'prompt_tokens': 7617, 'pp_tok_s': 1422.2, 'tg_tok_s': 38.7, 'gen_tokens': 128, 'wall_s': 8.7}
+esatapedico_b13468_ub512_n4_r2 {'prompt_tokens': 30285, 'pp_tok_s': 1226.3, 'tg_tok_s': 31.2, 'gen_tokens': 128, 'wall_s': 28.8}
+esatapedico_b13468_ub512_n4 turn 0: ctx   7634 tok (new  7634) | commit  31.9 GB
+esatapedico_b13468_ub512_n4 turn 1: ctx  15425 tok (new  7795) | commit  32.2 GB
+esatapedico_b13468_ub512_n4 turn 2: ctx  23021 tok (new  7600) | commit  32.4 GB
+esatapedico_b13468_ub512_n4 turn 3: ctx  30403 tok (new  7386) | commit  32.4 GB
+esatapedico_b13468_ub512_n4 turn 4: ctx  37667 tok (new  7268) | commit  32.4 GB
+esatapedico_b13468_ub512_n4 turn 5: ctx  45828 tok (new  8165) | commit  32.2 GB
+RAM free 2.7 GB | commit 38.5/43.7 GB
+0, 12053 MiB 1, 12470 MiB 
+=== restoring 06:47:34
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 11360)... model load can take 1-2 min for a 35B model.
+load 63 s
+ALL OK
+DONE 06:49:04

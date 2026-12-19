@@ -1,0 +1,103 @@
+=== esatapedico_b13468 05:57:01
+Starting profile 'qwen3.8-27b-esatapedico' (pid 7228)... model load can take 1-2 min for a 35B model.
+load 85 s
+RAM free 3.9 GB | commit 37.0/41.6 GB
+0, 11858 MiB 1, 12354 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'I4Sf3uTuj25ZtwEhpJWJWSXT3y2d0K8B'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**. The current weather is **31°C with light rain**. 🌧️
+vision         : A Shiba Inu dog clad in a bright orange astronaut suit stands on a gray, cratered lunar surface, holding a waving flag with blue, yellow, red, and white stripes and a star emblem, set
+ALL OK
+20 requests: 20 correct tool calls, 0 garbled
+esatapedico_b13468 {'tok_s_median': 40.2, 'acceptance': 0.932, 'correct': 15, 'n': 15}
+esatapedico_b13468 {'prompt_tokens': 7614, 'pp_tok_s': 1424.3, 'tg_tok_s': 33.8, 'gen_tokens': 128, 'wall_s': 9.2}
+esatapedico_b13468 {'prompt_tokens': 30290, 'pp_tok_s': 1300.4, 'tg_tok_s': 31.8, 'gen_tokens': 128, 'wall_s': 27.3}
+esatapedico_b13468 turn 0: ctx   7632 tok (new  7632) | commit  31.9 GB
+esatapedico_b13468 turn 1: ctx  15423 tok (new  7795) | commit  32.2 GB
+esatapedico_b13468 turn 2: ctx  23019 tok (new  7600) | commit  32.4 GB
+esatapedico_b13468 turn 3: ctx  30401 tok (new  7386) | commit  32.4 GB
+esatapedico_b13468 turn 4: ctx  37665 tok (new  7268) | commit  32.4 GB
+esatapedico_b13468 turn 5: ctx  45826 tok (new  8165) | commit  32.2 GB
+RAM free 2.7 GB | commit 38.5/43.7 GB
+0, 12104 MiB 1, 12468 MiB 
+esatapedico_b13468 explain 290 tok 30.2 tok/s stop | TCP เหมือนส่งจดหมายที่ต้องตรวจสอบว่ามีใครรับ และถ้าหายจะส่งให้ใหม่   จึงเหมาะกับ
+esatapedico_b13468 translate 209 tok 34.0 tok/s stop | รายงานประจำไตรมาสชี้ว่ารายได้เพิ่มขึ้น 12% ขณะที่ต้นทุนดำเนินงานลดลง แต่คณะกรรมก
+esatapedico_b13468 math 223 tok 36.0 tok/s stop | ต้องจ่าย **141.75 บาท**  วิธีคิดสั้นๆ:   45 × 3.5 = 157.5   ลด 10% คือจ่าย 90%: 
+esatapedico_b13468 summary 496 tok 34.2 tok/s stop | กรมอุตุนิยมวิทยาเตือนให้ระวังพายุฤดูร้อนระหว่างวันที่ 12-14 นี้ ในภาคเหนือและภาค
+esatapedico_b13468 soc_alert 272 tok 34.5 tok/s stop | ⚠️ แจ้งเตือนความปลอดภัย   ตรวจพบการพยายามล็อกอิน SSH ผิด 50 ครั้ง ภายใน 5 นาที  
+esatapedico_b13468 thai: 234/354 new items ok (175s)
+--- esatapedico_b13468 end 06:06:58
+=== esatapedico_b13468_ub1024_n3 06:06:58
+Starting profile 'qwen3.8-27b-esatapedico' (pid 9008)... model load can take 1-2 min for a 35B model.
+load 77 s
+RAM free 3.4 GB | commit 38.8/43.7 GB
+0, 12493 MiB 1, 12988 MiB 
+esatapedico_b13468_ub1024_n3 {'tok_s_median': 44.8, 'acceptance': 0.898, 'correct': 15, 'n': 15}
+esatapedico_b13468_ub1024_n3 {'prompt_tokens': 7613, 'pp_tok_s': 1341.9, 'tg_tok_s': 36.5, 'gen_tokens': 128, 'wall_s': 9.2}
+esatapedico_b13468_ub1024_n3 {'prompt_tokens': 30284, 'pp_tok_s': 1186.1, 'tg_tok_s': 32.2, 'gen_tokens': 128, 'wall_s': 29.5}
+RAM free 2.8 GB | commit 39.6/43.9 GB
+0, 12600 MiB 1, 13104 MiB 
+=== esatapedico_b13468_ub2048_n4 06:10:47
+Starting profile 'qwen3.8-27b-esatapedico' (pid 11204)... model load can take 1-2 min for a 35B model.
+load 77 s
+RAM free 4.5 GB | commit 42.4/45.3 GB
+0, 13753 MiB 1, 14252 MiB 
+esatapedico_b13468_ub2048_n4 {'tok_s_median': 49.3, 'acceptance': 0.852, 'correct': 15, 'n': 15}
+esatapedico_b13468_ub2048_n4 {'prompt_tokens': 7613, 'pp_tok_s': 1241.9, 'tg_tok_s': 36.2, 'gen_tokens': 128, 'wall_s': 9.7}
+esatapedico_b13468_ub2048_n4 {'prompt_tokens': 30288, 'pp_tok_s': 1052.6, 'tg_tok_s': 34.8, 'gen_tokens': 128, 'wall_s': 32.5}
+RAM free 3.6 GB | commit 43.0/45.7 GB
+0, 13801 MiB 1, 14378 MiB 
+=== utautako_b13468 06:14:28
+Starting profile 'qwen3.8-27b-utautako' (pid 7856)... model load can take 1-2 min for a 35B model.
+load 72 s
+RAM free 4.6 GB | commit 36.5/41.6 GB
+0, 12705 MiB 1, 12480 MiB 
+tool call      : OK [{'type': 'function', 'function': {'name': 'get_weather', 'arguments': '{"city":"Bangkok"}'}, 'id': 'KTc1jgUVpa5os6jrXHdTg6CYc0raJeCk'}]
+streamed call  : OK get_weather {"city":"Bangkok"} tool_calls
+tool loop      : OK ['read_file', 'get_weather', 'answer'] You live in **Chiang Mai**, and the current weather is:  - **Temperature:** 31°C - **Conditions:** Light rain  You might
+vision         : A Shiba Inu dressed in an orange astronaut suit and helmet stands on a cratered, moon-like surface, holding a Samoan flag on a pole, with a glowing full moon visible in the dark starr
+ALL OK
+20 requests: 19 correct tool calls, 0 garbled
+utautako_b13468 {'tok_s_median': 41.6, 'acceptance': 0.934, 'correct': 15, 'n': 15}
+utautako_b13468 {'prompt_tokens': 7611, 'pp_tok_s': 1094.1, 'tg_tok_s': 35.0, 'gen_tokens': 128, 'wall_s': 10.6}
+utautako_b13468 {'prompt_tokens': 30287, 'pp_tok_s': 1009.2, 'tg_tok_s': 28.4, 'gen_tokens': 128, 'wall_s': 34.5}
+utautako_b13468 turn 0: ctx   7631 tok (new  7631) | commit  31.2 GB
+utautako_b13468 turn 1: ctx  15430 tok (new  7803) | commit  31.5 GB
+utautako_b13468 turn 2: ctx  23034 tok (new  7608) | commit  31.7 GB
+utautako_b13468 turn 3: ctx  30424 tok (new  7394) | commit  31.7 GB
+utautako_b13468 turn 4: ctx  37696 tok (new  7276) | commit  31.7 GB
+utautako_b13468 turn 5: ctx  45865 tok (new  8173) | commit  31.5 GB
+RAM free 3.6 GB | commit 37.9/42.7 GB
+0, 12853 MiB 1, 12496 MiB 
+utautako_b13468 explain 539 tok 30.8 tok/s stop | TCP ราวกับส่งจดหมายลงทะเบียน: ส่งทีละขั้น มีหมายเลขเรียงลำดับ และถามรับ ถ้าหายจะ
+utautako_b13468 translate 926 tok 35.0 tok/s stop | รายงานประจำไตรมาสชี้ว่ารายได้เพิ่มขึ้น 12% ขณะที่ค่าใช้จ่ายในการดำเนินงานลดลง แต
+utautako_b13468 math 199 tok 36.1 tok/s stop | 141.75 บาท  วิธีคิดสั้นๆ:   45 × 3.5 = 157.50   หักส่วนลด 10% → 157.50 × 0.90 = 
+utautako_b13468 summary 514 tok 34.9 tok/s stop | กรมอุตุนิยมวิทยาเตือนพายุฤดูร้อนในภาคเหนือและภาคตะวันออกเฉียงเหนือระหว่างวันที่ 
+utautako_b13468 soc_alert 385 tok 37.3 tok/s stop | ⚠️ แจ้งเตือนความปลอดภัย   พบการพยายามล็อกอิน SSH ผิด 50 ครั้งจาก IP 203.0.113.7 
+utautako_b13468 thai: 235/354 new items ok (189s)
+--- utautako_b13468 end 06:25:08
+=== utautako_b13468_ub1024_n3 06:25:08
+Starting profile 'qwen3.8-27b-utautako' (pid 16884)... model load can take 1-2 min for a 35B model.
+load 71 s
+RAM free 4.1 GB | commit 38.3/42.7 GB
+0, 13340 MiB 1, 13114 MiB 
+utautako_b13468_ub1024_n3 {'tok_s_median': 46.5, 'acceptance': 0.886, 'correct': 15, 'n': 15}
+utautako_b13468_ub1024_n3 {'prompt_tokens': 7616, 'pp_tok_s': 1043.4, 'tg_tok_s': 34.7, 'gen_tokens': 128, 'wall_s': 11.0}
+utautako_b13468_ub1024_n3 {'prompt_tokens': 30285, 'pp_tok_s': 965.8, 'tg_tok_s': 35.0, 'gen_tokens': 128, 'wall_s': 35.0}
+RAM free 3.7 GB | commit 38.9/43.7 GB
+0, 13347 MiB 1, 13132 MiB 
+=== utautako_b13468_ub2048_n4 06:28:53
+Starting profile 'qwen3.8-27b-utautako' (pid 11560)... model load can take 1-2 min for a 35B model.
+load 71 s
+RAM free 5.4 GB | commit 42.0/45.1 GB
+0, 14600 MiB 1, 14378 MiB 
+utautako_b13468_ub2048_n4 {'tok_s_median': 51.3, 'acceptance': 0.84, 'correct': 15, 'n': 15}
+utautako_b13468_ub2048_n4 {'prompt_tokens': 7616, 'pp_tok_s': 934.6, 'tg_tok_s': 38.1, 'gen_tokens': 128, 'wall_s': 11.5}
+utautako_b13468_ub2048_n4 {'prompt_tokens': 30281, 'pp_tok_s': 844.5, 'tg_tok_s': 29.1, 'gen_tokens': 128, 'wall_s': 40.3}
+RAM free 4.4 GB | commit 42.7/45.3 GB
+0, 14623 MiB 1, 14406 MiB 
+=== restoring 06:32:37
+Starting profile 'qwen3.8-27b-nvfp4-mtp' (pid 19304)... model load can take 1-2 min for a 35B model.
+load 99 s
+ALL OK
+DONE 06:34:40

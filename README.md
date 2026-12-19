@@ -365,6 +365,12 @@ Upgrade history:
   92.4%, 8k / 30k prefill **1326 / 1159 tok/s** (was 1100 / 1030), wall 9.5 / 30.9 s
   (was 11.0 / 33.8), likely the fused NVFP4 MMQ scale (#26048). Commit 29.9 →
   30.1GB up to 46k tokens.
+- **b13468, side by side** (1.2.0-dev, 2026-12-19) in `C:\llama.cpp\_b13468`, used only
+  by the profiles whose `llamaDir` points there. `C:\llama.cpp` stays on b12359: builds
+  after ~b12827 refuse the cdiamond NVFP4 file because its tensors have no `.scale`
+  companion ([#33297](https://github.com/ggml-org/llama.cpp/issues/33297)); b13026, b13368
+  (v1.2.0) and b13468 all fail the same way. Windows Firewall rules name the exe path, so a
+  build in a new folder needs its own inbound rule before other machines can reach it.
 
 ## Everyday commands (from any cmd.exe or PowerShell window)
 
@@ -947,9 +953,49 @@ MTP roughly doubles decode for both, but costs prefill (the draft head also
 runs over the prompt), so on a 30k prompt with a short answer NVFP4 is
 faster *without* MTP. Acceptance here is greedy (temp 0); at the profiles'
 temp 1.0 it was 64-79% in earlier tests, so expect less in real use.
-**For opencode-style long-prompt agent work, `qwen3.8-27b-nvfp4-mtp` is the
-best of the dense 27B profiles on this rig**: same quality as the Unsloth
+**For opencode-style long-prompt agent work, `qwen3.8-27b-nvfp4-mtp` was the
+best of the dense 27B profiles on this rig** until `qwen3.8-27b-esatapedico` (next section): same quality as the Unsloth
 file, the fastest prefill of the MTP options, and ~4GB more VRAM headroom.
+
+### NVFP4 files that load on current llama.cpp (`qwen3.8-27b-esatapedico`, adopted)
+
+Tested 2026-12-19. Two NVFP4 + MTP files of the same model whose tensors carry the
+`.scale` that newer builds require: esatapedico MID-HIGH (16.9GB, attention in NVFP4) and
+utautako Q6attn (17.4GB, attention in Q6_K). Both ran on b13468; the old profile's
+figures are from b12359, so speed differences mix the file and the build.
+
+| `-ub` 512, draft depth 2 | `qwen3.8-27b-nvfp4-mtp` | esatapedico | utautako |
+|---|---|---|---|
+| Decode, greedy | 39.8 tok/s | 40.2 | **41.6** |
+| Prefill / decode @ ~30k prompt | 1159 / 27.5 | **1300 / 31.8** | 1009 / 28.4 |
+| 30k prompt + 128 tokens, wall | 30.9 s | **27.3 s** | 34.5 s |
+| Correct tool calls (20) | 19 | 20 | 19 |
+| ThaiExam (354) | 240* | 234 | 235 |
+| Peak commit up to 46k tokens | **30.1GB** | 32.4GB | 31.7GB |
+
+\* Measured in October without MTP. The gaps are within noise.
+
+Tuning esatapedico (`-ub` / `--spec-draft-n-max`):
+
+| | 512/2 | **512/3** | 512/4 | 1024/3 | 2048/4 |
+|---|---|---|---|---|---|
+| Decode, greedy | 40.2 | **45.0** | 49.1 | 44.8 | 49.3 |
+| Draft acceptance | 93.2% | 89.8% | 85.2% | 89.8% | 85.2% |
+| Prefill @ ~30k | 1300 | 1277 | 1228 | 1186 | 1053 |
+| 30k prompt + 128 tokens, wall | 27.3 s | 27.7 s | 28.6 s | 29.5 s | 32.5 s |
+| System commit left after the run | 5.2GB | 5.2GB | 5.2GB | 4.3GB | 2.7GB |
+
+512/3 and 512/4 long-prompt figures are the mean of two runs, the rest one. A larger
+`-ub` made prefill slower and used more memory. Depth 4 is faster on short prompts but
+no faster at 30k, so the profile uses 512/3.
+
+Checked in real use afterwards: in a tool-use test of 216 answers, timeouts at 180 s fell from 36
+to 15, and answers with stray foreign script went from 25 to 30. In about 4.5 hours of use: 380
+requests, 33.6 tok/s average decode, no memory errors.
+
+The profile keeps `--alias qwen3.8-27b-nvfp4-mtp`, so clients need no change, and
+`qwen3.8-27b-nvfp4-mtp` itself stays installed as the rollback. Scripts:
+`bench/run_scale_models.sh`, `bench/run_ub512.sh`.
 
 ### New coding models: Flint and Swift 1.5 (`flint-40b`, `swift-1.5-mtp`)
 

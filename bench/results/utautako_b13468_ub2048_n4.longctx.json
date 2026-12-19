@@ -1,0 +1,16 @@
+{
+ "8000": {
+  "prompt_tokens": 7616,
+  "pp_tok_s": 934.6,
+  "tg_tok_s": 38.1,
+  "gen_tokens": 128,
+  "wall_s": 11.5
+ },
+ "32000": {
+  "prompt_tokens": 30281,
+  "pp_tok_s": 844.5,
+  "tg_tok_s": 29.1,
+  "gen_tokens": 128,
+  "wall_s": 40.3
+ }
+}
